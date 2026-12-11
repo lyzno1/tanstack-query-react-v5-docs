@@ -8,8 +8,8 @@ description: 本文档站的上游同步信息。
 - 上游仓库： [https://github.com/TanStack/query.git](https://github.com/TanStack/query.git)
 - 跟踪策略： `upstream-main`
 - 当前同步引用： `main`
-- 上游提交： `645291a439da6ca9b65e6f5dd248c447fb1f290a`
-- 同步时间（UTC）： `2026-09-24T08:32:06.390Z`
+- 上游提交： `fa0f5a9896ee1c25fa0a8e0f02d10743dea292cb`
+- 同步时间（UTC）： `2026-12-11T19:43:57.042Z`
 
 ## 同步数量
 
@@ -17,4 +17,4 @@ description: 本文档站的上游同步信息。
 - React 文档页面： 270
 - 核心 API 参考页面： 0
 - ESLint 文档页面： 9
-- 自动生成的示例链接页面： 25
+- 自动生成的示例链接页面： 27
