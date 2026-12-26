@@ -8,8 +8,8 @@ This site tracks TanStack Query React docs from the v5 release line.
 - Upstream repo: [https://github.com/TanStack/query.git](https://github.com/TanStack/query.git)
 - Tracking strategy: `upstream-main`
 - Current synced ref: `main`
-- Upstream commit: `645291a439da6ca9b65e6f5dd248c447fb1f290a`
-- Synced at (UTC): `2026-09-24T08:32:06.390Z`
+- Upstream commit: `2bd4cd05a74f38f5ad147567939ce3edb967efbf`
+- Synced at (UTC): `2026-12-26T10:11:22.988Z`
 
 ## Synced counts
 
@@ -17,4 +17,4 @@ This site tracks TanStack Query React docs from the v5 release line.
 - React docs pages: 270
 - Core reference pages: 0
 - ESLint docs pages: 9
-- Generated example redirect pages: 25
+- Generated example redirect pages: 27
